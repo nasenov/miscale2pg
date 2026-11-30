@@ -2,24 +2,15 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "packageRules": [
     {
-      "matchUpdateTypes": ["major"],
-      "semanticCommitType": "feat",
-      "commitMessagePrefix": "{{semanticCommitType}}({{semanticCommitScope}})!:",
-      "commitMessageExtra": "({{currentVersion}} ➔ {{newVersion}})"
+      "matchPackageNames": ["*"],
+      "semanticCommitType": "chore"
     },
     {
-      "matchUpdateTypes": ["minor"],
-      "semanticCommitType": "feat",
-      "commitMessageExtra": "({{currentVersion}} ➔ {{newVersion}})"
-    },
-    {
-      "matchUpdateTypes": ["patch"],
-      "semanticCommitType": "fix",
+      "matchUpdateTypes": ["major", "minor", "patch"],
       "commitMessageExtra": "({{currentVersion}} ➔ {{newVersion}})"
     },
     {
       "matchUpdateTypes": ["digest"],
-      "semanticCommitType": "fix",
       "commitMessageExtra": "({{currentDigestShort}} ➔ {{newDigestShort}})"
     },
     {
