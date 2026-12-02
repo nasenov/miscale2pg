@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.5.1](https://github.com/nasenov/miscale2pg/compare/0.5.0...0.5.1) (2026-12-02)
+
+
+### Continuous Integration
+
+* **github-action:** update action graalvm/setup-graalvm (v1.6.10 ➔ v1.6.11) ([#136](https://github.com/nasenov/miscale2pg/issues/136)) ([54753d1](https://github.com/nasenov/miscale2pg/commit/54753d194a60ed70e1a519d17ea887f8baf8090a))
+
+
+### Miscellaneous Chores
+
+* **config:** migrate config .renovaterc.json ([#138](https://github.com/nasenov/miscale2pg/issues/138)) ([a342423](https://github.com/nasenov/miscale2pg/commit/a3424231dbd98492ff7ee51ea2164c5bebe4db53))
+* **deps:** update dependency org.mock-server:mockserver-client-java (9.4.0 ➔ 9.4.1) ([#134](https://github.com/nasenov/miscale2pg/issues/134)) ([dbbc4bc](https://github.com/nasenov/miscale2pg/commit/dbbc4bc75bbec5c05adae1b41fdca4fa41366373))
+* renovate treat github actions and gradle updates as chore ([d2710ea](https://github.com/nasenov/miscale2pg/commit/d2710eac3475171e390054013ae1534d9f30c139))
+* use mend renovate runner ([dea898f](https://github.com/nasenov/miscale2pg/commit/dea898f8f14c4b95942a8ce6820a61fe256aaa1d))
+
 ## [0.5.0](https://github.com/nasenov/miscale2pg/compare/0.4.0...0.5.0) (2026-11-30)
 
 
