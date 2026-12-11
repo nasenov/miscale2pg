@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.5.1](https://github.com/nasenov/miscale2pg/compare/0.5.0...0.5.1) (2026-12-11)
+
+
+### Continuous Integration
+
+* **github-action:** update action graalvm/setup-graalvm (v1.6.10 ➔ v1.6.11) ([#136](https://github.com/nasenov/miscale2pg/issues/136)) ([54753d1](https://github.com/nasenov/miscale2pg/commit/54753d194a60ed70e1a519d17ea887f8baf8090a))
+
+
+### Miscellaneous Chores
+
+* **config:** migrate config .renovaterc.json ([#138](https://github.com/nasenov/miscale2pg/issues/138)) ([a342423](https://github.com/nasenov/miscale2pg/commit/a3424231dbd98492ff7ee51ea2164c5bebe4db53))
+* **deps:** update dependency org.mock-server:mockserver-client-java (9.4.0 ➔ 9.4.1) ([#134](https://github.com/nasenov/miscale2pg/issues/134)) ([dbbc4bc](https://github.com/nasenov/miscale2pg/commit/dbbc4bc75bbec5c05adae1b41fdca4fa41366373))
+* **deps:** update plugin org.graalvm.buildtools.native (1.1.20 ➔ 1.1.21) ([#140](https://github.com/nasenov/miscale2pg/issues/140)) ([41ce2fe](https://github.com/nasenov/miscale2pg/commit/41ce2fef6eda1b43f341f8c3bb5e5c2453dc851b))
+* **github-action:** update action googleapis/release-please-action (v5.0.0 ➔ v5.0.1) ([#139](https://github.com/nasenov/miscale2pg/issues/139)) ([3b0929f](https://github.com/nasenov/miscale2pg/commit/3b0929f7ec8ec7c2aac39af5bb6af89ea898a60c))
+* **github-action:** update action googleapis/release-please-action (v5.0.1 ➔ v5.0.2) ([#141](https://github.com/nasenov/miscale2pg/issues/141)) ([daa14e4](https://github.com/nasenov/miscale2pg/commit/daa14e467538c219fe3ff4a07a3199f5b631fc37))
+* **github-action:** update action gradle/actions (9de80aa ➔ e8fca55) ([#144](https://github.com/nasenov/miscale2pg/issues/144)) ([a7497b5](https://github.com/nasenov/miscale2pg/commit/a7497b5f942fc57765a6293d7ace08c8b62fc320))
+* **github-action:** update action gradle/actions (v6.4.1 ➔ v6.5.0) ([#143](https://github.com/nasenov/miscale2pg/issues/143)) ([3258eb7](https://github.com/nasenov/miscale2pg/commit/3258eb79e76ea0b79be17b66d0cea3633a9a001f))
+* **gradle:** update gradle (9.9.3 ➔ 9.9.4) ([#142](https://github.com/nasenov/miscale2pg/issues/142)) ([f2d1fcb](https://github.com/nasenov/miscale2pg/commit/f2d1fcb2bc74e12000afa40d008c19ff4f0811cd))
+* renovate treat github actions and gradle updates as chore ([d2710ea](https://github.com/nasenov/miscale2pg/commit/d2710eac3475171e390054013ae1534d9f30c139))
+* use mend renovate runner ([dea898f](https://github.com/nasenov/miscale2pg/commit/dea898f8f14c4b95942a8ce6820a61fe256aaa1d))
+
 ## [0.5.0](https://github.com/nasenov/miscale2pg/compare/0.4.0...0.5.0) (2026-11-30)
 
 
