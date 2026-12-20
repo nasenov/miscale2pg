@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.5.2](https://github.com/nasenov/miscale2pg/compare/0.5.1...0.5.2) (2026-12-20)
+
+
+### Miscellaneous Chores
+
+* **deps:** update plugin org.springframework.boot (4.2.0 ➔ 4.2.1) ([#148](https://github.com/nasenov/miscale2pg/issues/148)) ([cfd4f34](https://github.com/nasenov/miscale2pg/commit/cfd4f34cb3b909875bd90dae2f77da54cdc0c568))
+* **github-action:** update action actions/create-github-app-token (v3.4.0 ➔ v3.5.0) ([#150](https://github.com/nasenov/miscale2pg/issues/150)) ([ccbca8d](https://github.com/nasenov/miscale2pg/commit/ccbca8d99d26d45b2126e94f8b91041935438527))
+* **github-action:** update action googleapis/release-please-action (v5.0.3 ➔ v5.0.4) ([#149](https://github.com/nasenov/miscale2pg/issues/149)) ([04b8188](https://github.com/nasenov/miscale2pg/commit/04b8188bc5ceb21fd874bd74527d0ba146c6ca7e))
+
 ## [0.5.1](https://github.com/nasenov/miscale2pg/compare/0.5.0...0.5.1) (2026-12-15)
 
 
